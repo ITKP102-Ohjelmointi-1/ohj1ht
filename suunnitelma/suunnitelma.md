@@ -6,23 +6,23 @@ Poista sitten *kaikki* suluilla merkityt kohdat.)
 
 ## Tietoja 
 
-Tekijä: (Etunimi Sukunimi)
+Tekijä: Lauri Uuksulainen
 
-Työ git-varaston osoite: <https://gitlab.jyu.fi/anlakane/ohj1ht> (*Korvaa* tämä osoite oman git-varastosi osoitteella)
+Työ git-varaston osoite: <https://github.com/Ukez1/ohj1ht> (*Korvaa* tämä osoite oman git-varastosi osoitteella)
 
-Pelin nimi: (Nimi)
+Pelin nimi: Crystal Dungeon
 
-Pelialusta: Windows/macOS/Linux (Valitse alusta)
+Pelialusta: Windows 
 
-Pelaajien lukumäärä: 1/2/3/4 (Valitse pelaajien lukumäärä)
+Pelaajien lukumäärä: 2 
 
 ## Pelin tarina
 
-(Pelin tarina.)
+Paha voima on päässyt irralleen ja saastuttanut voimaa tuottavat kristallit muodostaen niistä hirviöitä. 
 
 ## Pelin idea ja tavoitteet
 
-(Pelin idea ja tavoitteet.)
+Pelin ideana on kerätä vielä saastuttamattomat kristallit, tuhota viholliset sekä pyrkiä vapauttamaan kristallit pahan voiman vallasta. 
 
 ## Hahmotelma pelistä
 

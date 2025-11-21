@@ -26,26 +26,24 @@ Pelin ideana on kerätä vielä saastuttamattomat kristallit, tuhota viholliset 
 
 ## Hahmotelma pelistä
 
-(Kun olet lisännyt suunnitelmakuvan tähän hakemistoon, linkitä se tähän alle. Alla on esimerkkikuvan linkitys.)
-
-![Esimerkkikuva](esimerkkikuva.png "Esimerkkikuva")
+![Suunnitelmakuva](suunnitelmakuva.png "Suunnitelmakuva")
 
 ## Toteutuksen suunnitelma
 
 Helmikuu
 
-- (Tavoite 1)
-- (Tavoite 2)
-- (Tavoite 3)
+- Toimivat viholliset
+- Pistetaulukko 
+- Pisteiden kerääminen (vihollisten tuhoaminen ja kristallien kerääminen)
 
 Maaliskuu
 
-- (Tavoite 1)
-- (Tavoite 2)
-- (Tavoite 3)
+- Pomo
+- Hahmon aseet
+- Liikkuvat objektit
 
 Jos aikaa jää
 
-- (Tavoite 1)
-- (Tavoite 2)
+- Lisäaseita
+- Vaikuestasoja (helppo, tavallinen, vaikea)
 - (Tavoite 3)
